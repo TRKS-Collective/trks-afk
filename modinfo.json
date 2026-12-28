@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "afkmod",
+  "name": "AFK Mod",
+  "description": "/afk: Spieler sind unverwundbar, verlieren keinen Hunger und werden nicht angegriffen.",
+  "authors": ["Claude"],
+  "version": "1.0.1",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": { "game": "1.23.0-pre.5", "survival": "" }
+}
